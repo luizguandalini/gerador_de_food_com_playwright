@@ -1,0 +1,12 @@
+{
+  "name": "playwright-google-search",
+  "version": "1.0.0",
+  "description": "Pesquisa no Google usando Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
